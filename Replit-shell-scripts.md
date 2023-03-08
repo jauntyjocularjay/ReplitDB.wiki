@@ -13,7 +13,7 @@ git config --global user.name "USER_NAME"
 git push origin NAME_OF_BRANCH # NAME_OF_BRANCH
 
 # Commit changes to git
-git commit -a -m 'Merged conversion to classes, keeping the previous class to support any projects that need it.'
+git commit -a -m 'MESSAGE' # MESSAGE
 
 # Push changes to Git
 git push origin NAME_OF_BRANCH # NAME_OF_BRANCH
