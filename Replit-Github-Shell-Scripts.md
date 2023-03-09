@@ -1,6 +1,0 @@
-
-`.PushMergeDeletePrune.sh`
-
-```
-
-```
